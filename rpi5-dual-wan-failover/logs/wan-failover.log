@@ -1,0 +1,9 @@
+2026-11-26 07:16:02 started, active=eth0
+2026-11-26 07:18:58 started, active=eth0
+2026-11-26 07:21:52 WARN eth0 probe failed (1/3)
+2026-11-26 07:22:01 WARN eth0 probe failed (2/3)
+2026-11-26 07:25:35 WARN eth0 probe failed (1/3)
+2026-11-26 07:25:44 WARN eth0 probe failed (2/3)
+2026-11-26 07:25:53 WARN eth0 probe failed (3/3)
+2026-11-26 07:25:53 FAILOVER eth0 -> wlan0
+2026-11-26 07:26:17 RECOVERY wlan0 -> eth0

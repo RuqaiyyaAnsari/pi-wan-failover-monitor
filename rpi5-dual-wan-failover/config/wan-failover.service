@@ -1,0 +1,10 @@
+[Unit]
+Description=WAN failover monitor
+After=network-online.target NetworkManager.service
+
+[Service]
+ExecStart=/usr/local/bin/wan-failover.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
